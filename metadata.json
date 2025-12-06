@@ -1,0 +1,5 @@
+{
+  "name": "TradeSight AI",
+  "description": "Advanced Technical Analysis assistant powered by Gemini. Analyze stocks, sectors, and indices using Pivot Points, MACD, RSI, and Volatility measures.",
+  "requestFramePermissions": []
+}
